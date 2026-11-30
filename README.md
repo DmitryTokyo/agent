@@ -61,6 +61,7 @@ ln -s ../../.agents/skills/<name> ~/.claude/skills/<name>
 | obra/superpowers | `references/superpowers/` | целый порядок разработки от идеи до pull request, с TDD и планами | — |
 | EpicenterHQ/epicenter | GitHub | `abstraction`: свернуть сложную работу в минимум, нужный для решения | `abstraction`, пробую с 2026-11-16 |
 | мои | `agent-kit/` | цепочка задача → план → тикеты → ревью → pull request | копируется в проект |
+| мои, рабочий проект | `~/dev/work/zipsale-web` | скиллы `zip-*` в `.agents/skills/`. Я много с ними работаю и постоянно их правлю. Отсюда черпаем многое для общих скиллов | — |
 
 ### Дизайн
 
