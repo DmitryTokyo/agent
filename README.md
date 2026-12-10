@@ -41,7 +41,7 @@
 
 | Проект | Как берёт скиллы | Сверен с `agent-kit` |
 |---|---|---|
-| `~/dev/work/zipsale-web` | свои копии `zip-*` в `.agents/skills/`, правим вручную. Отсюда черпаем многое для общих скиллов | `8513b9f` |
+| `~/dev/work/zipsale-web` | свои копии `zip-*` в `.agents/skills/`, правим вручную. Отсюда черпаем многое для общих скиллов | `d50b51a` |
 | `~/dev/aura-pacific/aura-pacific-shop` | общие по ссылке, свои `as-*`, правила в `docs/agents/skills/` | коммит в `.agents/agent-kit.json` |
 | `~/dev/work/zipsale_chrome_extension` | общие по ссылке, свои `ex-*`, правила в `docs/agents/skills/` | коммит в `.agents/agent-kit.json` |
 | `~/dev/work/categories_matcher` | свои `cm-*` в `.agents/skills/`, правим вручную | ещё не сверяли |
@@ -68,6 +68,10 @@
 ```bash
 ln -s ../../.agents/skills/<name> ~/.claude/skills/<name>
 ```
+
+Чтобы `AGENTS.md` не раздувался, его проверяет `agent-kit/skills/edit-docs/agents-md.md`. Там написано, что остаётся в
+файле, куда уходит остальное и сколько строк можно. `edit-docs` читает этот файл при каждой правке `AGENTS.md`. Проект
+со своим скиллом правки документов ставит в него ту же ссылку.
 
 Если беру чужой скилл и переделываю его, он переезжает в `agent-kit`. В первой строке пишу, откуда он и с какого
 коммита, чтобы потом сравнить с новой версией автора.
