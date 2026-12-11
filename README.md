@@ -9,6 +9,7 @@
 ~/dev/agent/
   workflow/      как мы разрабатываем с агентом и где лежат знания
   agent-kit/     мои скиллы (git: DmitryTokyo/agent-kit), оглавление в INDEX.md
+  vendor/        копии чужих скиллов, которые подключены; как обновлять — в vendor/README.md
   references/    чужие наборы, только для чтения; отсюда ничего не подключено
   README.md      этот файл
 ```
@@ -34,6 +35,9 @@
 
 Скиллы `agent-kit` подключены ссылками в `~/.agents/skills`. Правка в наборе сразу видна всем проектам на этой машине.
 Особенности проекта записаны в его `docs/agents/`. Как подключить проект, написано в `agent-kit/INDEX.md`.
+
+Чужие скиллы тоже подключены ссылками, на копии в `vendor/`. Чужой скилл ставлю только через `vendor/`, не через
+`npx skills add`: так я читаю каждое изменение до того, как его увидит агент.
 
 ## Проекты со скиллами
 
@@ -62,12 +66,7 @@
 `~/.agents/skills` и `~/.claude/skills` и пишу строку в раздел «Убраны» ниже. В настройках харнессов скиллы не
 выключаю: у Claude и Codex эти выключатели лежат в разных файлах и быстро расходятся.
 
-Вернуть скилл: `npx skills add <источник> --skill <имя>` или скопировать его папку в `~/.agents/skills` и поставить
-ссылку:
-
-```bash
-ln -s ../../.agents/skills/<name> ~/.claude/skills/<name>
-```
+Вернуть чужой скилл: добавить его по шагам из `vendor/README.md`.
 
 Чтобы `AGENTS.md` не раздувался, его проверяет `agent-kit/skills/edit-docs/agents-md.md`. Там написано, что остаётся в
 файле, куда уходит остальное и сколько строк можно. `edit-docs` читает этот файл при каждой правке `AGENTS.md`. Проект
@@ -82,9 +81,10 @@ ln -s ../../.agents/skills/<name> ~/.claude/skills/<name>
 
 | Источник | Где | Что там | Подключено |
 |---|---|---|---|
-| mattpocock/skills | GitHub | проектирование модулей, отладка, предметная область, прототипы, допрос плана, передача сессии | `diagnosing-bugs`, `grilling`, `handoff`, `wizard`, `writing-for-agents` |
+| mattpocock/skills | GitHub | проектирование модулей, отладка, предметная область, прототипы, допрос плана, передача сессии | `diagnosing-bugs`, `grilling`, `handoff`, `wizard`, `writing-for-agents`, копии в `vendor/` |
 | obra/superpowers | `references/superpowers/` | целый порядок разработки от идеи до pull request, с TDD и планами | — |
-| EpicenterHQ/epicenter | GitHub | `abstraction`: свернуть сложную работу в минимум, нужный для решения | `abstraction`, пробую с 2026-11-16 |
+| EpicenterHQ/epicenter | GitHub | `abstraction`: свернуть сложную работу в минимум, нужный для решения | `abstraction`, пробую с 2026-11-16, копия в `vendor/` |
+| MrZoyo/deslop-GPT | GitHub | `deslop`: убрать лишние тесты, проверки и запасные ветки, которые накопил агент | `deslop`, копия в `vendor/` |
 | мои | `agent-kit/` | цепочка задача → план → тикеты → ревью → pull request | все, ссылками |
 
 ### Дизайн
@@ -97,10 +97,10 @@ ln -s ../../.agents/skills/<name> ~/.claude/skills/<name>
 
 | Источник | Где | Что там | Подключено |
 |---|---|---|---|
-| N1arko/redaktura-skills | GitHub | редактура русских текстов по методу Сарычевой | `redaktura`, копия, обновляю вручную |
+| N1arko/redaktura-skills | GitHub | редактура русских текстов по методу Сарычевой | `redaktura`, копия в `vendor/` |
 | blader/humanizer | GitHub | убирает из английского текста обороты, по которым видно нейросеть | — |
 | anthropics/skills | GitHub | `doc-coauthoring`: пошаговая совместная работа над документом | `doc-coauthoring`, пробую с 2026-11-16 |
-| EpicenterHQ/epicenter | GitHub | `google-devdocs-style`: английская документация по стилю Google | `google-devdocs-style`, пробую с 2026-11-16 |
+| EpicenterHQ/epicenter | GitHub | `google-devdocs-style`: английская документация по стилю Google | `google-devdocs-style`, пробую с 2026-11-16, копия в `vendor/` |
 
 ### Где искать скиллы
 
