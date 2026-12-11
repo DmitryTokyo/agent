@@ -11,6 +11,7 @@
 | Скилл | Источник | Путь в источнике | Коммит |
 |---|---|---|---|
 | `writing-for-agents` | mattpocock/skills | `skills/productivity/writing-for-agents` | `32165827` (2026-08-19) |
+| `handoff` | mattpocock/skills | `skills/productivity/handoff` | `0f5e033e` (2026-10-06) |
 | `abstraction` | EpicenterHQ/epicenter | `.agents/skills/abstraction` | `7be34ca6` (2026-11-01) |
 | `google-devdocs-style` | EpicenterHQ/epicenter | `.agents/skills/google-devdocs-style` | `823cdbeb` (2026-08-26) |
 | `deslop` | MrZoyo/deslop-GPT | `skills/deslop` | `0cc15c03` (2026-09-04) |

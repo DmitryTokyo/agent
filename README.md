@@ -81,7 +81,7 @@
 
 | Источник | Где | Что там | Подключено |
 |---|---|---|---|
-| mattpocock/skills | GitHub | проектирование модулей, отладка, предметная область, прототипы, допрос плана, передача сессии | `writing-for-agents`, копия в `vendor/` |
+| mattpocock/skills | GitHub | проектирование модулей, отладка, предметная область, прототипы, допрос плана, передача сессии | `writing-for-agents`, копия в `vendor/`; `handoff`, пробую с 2026-12-11 |
 | obra/superpowers | `references/superpowers/` | целый порядок разработки от идеи до pull request, с TDD и планами | — |
 | EpicenterHQ/epicenter | GitHub | `abstraction`: свернуть сложную работу в минимум, нужный для решения | `abstraction`, пробую с 2026-11-16, копия в `vendor/` |
 | MrZoyo/deslop-GPT | GitHub | `deslop`: убрать лишние тесты, проверки и запасные ветки, которые накопил агент | `deslop`, копия в `vendor/` |
@@ -117,7 +117,6 @@
 |---|---|---|---|
 | `diagnosing-bugs` | mattpocock/skills | трудный баг или падение скорости; Codex читал его сам | 2026-12-11 |
 | `grilling` | mattpocock/skills | допрос плана; в `agent-kit` есть свой `grill-one` | 2026-12-11 |
-| `handoff` | mattpocock/skills | передать сессию другому агенту | 2026-12-11 |
 | `wizard` | mattpocock/skills | пошаговый bash-мастер для шагов, которые делает человек | 2026-12-11 |
 | `humanizer` | blader/humanizer | английский текст звучит как от нейросети; для русского есть `redaktura` | 2026-11-16 |
 | `codebase-design` | mattpocock/skills | спроектировать модуль: интерфейс, швы, тестируемость | 2026-11-15 |
