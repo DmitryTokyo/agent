@@ -16,6 +16,13 @@
 | `google-devdocs-style` | EpicenterHQ/epicenter | `.agents/skills/google-devdocs-style` | `823cdbeb` (2026-08-26) |
 | `deslop` | MrZoyo/deslop-GPT | `skills/deslop` | `0cc15c03` (2026-09-04) |
 | `redaktura` | N1arko/redaktura-skills | `redaktura` | `d1ebaff4` (2026-08-10) |
+| `blast-radius` | Lancetnik/skills | `skills/engineering/blast-radius` | `e7c6c14d` (2026-12-10) |
+| `pr-review` | Lancetnik/skills | `skills/engineering/pr-review` | `e7c6c14d` (2026-12-10) |
+| `review` | Lancetnik/skills | `skills/engineering/review` | `e7c6c14d` (2026-12-10) |
+| `spec-review` | Lancetnik/skills | `skills/engineering/spec-review` | `e7c6c14d` (2026-12-10) |
+| `grilling` | Lancetnik/skills | `skills/productivity/grilling` | `e7c6c14d` (2026-12-10) |
+| `repo-tidy` | Lancetnik/skills | `skills/productivity/repo-tidy` | `e7c6c14d` (2026-12-10) |
+| `show-me` | Lancetnik/skills | `skills/productivity/show-me` | `e7c6c14d` (2026-12-10) |
 
 Коммит — тот, с которым копия совпадает байт в байт.
 
