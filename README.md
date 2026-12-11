@@ -85,7 +85,7 @@
 | obra/superpowers | `references/superpowers/` | целый порядок разработки от идеи до pull request, с TDD и планами | — |
 | EpicenterHQ/epicenter | GitHub | `abstraction`: свернуть сложную работу в минимум, нужный для решения | `abstraction`, пробую с 2026-11-16, копия в `vendor/` |
 | MrZoyo/deslop-GPT | GitHub | `deslop`: убрать лишние тесты, проверки и запасные ветки, которые накопил агент | `deslop`, копия в `vendor/` |
-| Lancetnik/skills | GitHub | ревью PR и спецификации, «радиус поражения» правки, допрос плана раундами, наглядные схемы, уборка веток | `blast-radius`, `grilling`, `pr-review`, `repo-tidy`, `review`, `show-me`, `spec-review`, пробую с 2026-12-11, копии в `vendor/` |
+| Lancetnik/skills | GitHub | ревью PR и спецификации, «радиус поражения» правки, допрос плана раундами, наглядные схемы, уборка веток | `blast-radius`, `pr-review`, `repo-tidy`, `review`, `show-me`, пробую с 2026-12-11, копии в `vendor/`; `grilling` и `spec-review` переделаны в `agent-kit` |
 | мои | `agent-kit/` | цепочка задача → план → тикеты → ревью → pull request | все, ссылками |
 
 ### Дизайн

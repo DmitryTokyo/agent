@@ -19,8 +19,6 @@
 | `blast-radius` | Lancetnik/skills | `skills/engineering/blast-radius` | `e7c6c14d` (2026-12-10) |
 | `pr-review` | Lancetnik/skills | `skills/engineering/pr-review` | `e7c6c14d` (2026-12-10) |
 | `review` | Lancetnik/skills | `skills/engineering/review` | `e7c6c14d` (2026-12-10) |
-| `spec-review` | Lancetnik/skills | `skills/engineering/spec-review` | `e7c6c14d` (2026-12-10) |
-| `grilling` | Lancetnik/skills | `skills/productivity/grilling` | `e7c6c14d` (2026-12-10) |
 | `repo-tidy` | Lancetnik/skills | `skills/productivity/repo-tidy` | `e7c6c14d` (2026-12-10) |
 | `show-me` | Lancetnik/skills | `skills/productivity/show-me` | `e7c6c14d` (2026-12-10) |
 
