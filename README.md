@@ -115,6 +115,7 @@
 
 | Скилл | Источник | Когда может понадобиться | Убран |
 |---|---|---|---|
+| `i-have-adhd` (плагин Claude и Codex) | ayghri/i-have-adhd | вряд ли: форму ответов задаёт `~/.claude/CLAUDE.md`, правила плагина с ним спорили | 2026-12-11 |
 | `diagnosing-bugs` | mattpocock/skills | трудный баг или падение скорости; Codex читал его сам | 2026-12-11 |
 | `grilling` | mattpocock/skills | допрос плана; в `agent-kit` есть свой `grill-one` | 2026-12-11 |
 | `wizard` | mattpocock/skills | пошаговый bash-мастер для шагов, которые делает человек | 2026-12-11 |
