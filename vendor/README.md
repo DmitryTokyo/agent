@@ -10,10 +10,6 @@
 
 | Скилл | Источник | Путь в источнике | Коммит |
 |---|---|---|---|
-| `diagnosing-bugs` | mattpocock/skills | `skills/engineering/diagnosing-bugs` | `f3fc5632` (2026-10-07) |
-| `grilling` | mattpocock/skills | `skills/productivity/grilling` | `95249b0b` (2026-10-07) |
-| `handoff` | mattpocock/skills | `skills/productivity/handoff` | `0f5e033e` (2026-10-06) |
-| `wizard` | mattpocock/skills | `skills/engineering/wizard` | `868c4cf2` (2026-10-06) |
 | `writing-for-agents` | mattpocock/skills | `skills/productivity/writing-for-agents` | `32165827` (2026-08-19) |
 | `abstraction` | EpicenterHQ/epicenter | `.agents/skills/abstraction` | `7be34ca6` (2026-11-01) |
 | `google-devdocs-style` | EpicenterHQ/epicenter | `.agents/skills/google-devdocs-style` | `823cdbeb` (2026-08-26) |
