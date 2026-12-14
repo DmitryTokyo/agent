@@ -1,3 +1,6 @@
 agent-kit/
 references/
 .DS_Store
+
+# lplan: the author gives no license, keep the copy local only
+vendor/lucasmeijer/
