@@ -86,7 +86,7 @@
 | EpicenterHQ/epicenter | GitHub | `abstraction`: свернуть сложную работу в минимум, нужный для решения | `abstraction`, пробую с 2026-11-16, копия в `vendor/` |
 | MrZoyo/deslop-GPT | GitHub | `deslop`: убрать лишние тесты, проверки и запасные ветки, которые накопил агент | `deslop`, копия в `vendor/` |
 | Lancetnik/skills | GitHub | ревью PR и спецификации, «радиус поражения» правки, допрос плана раундами, наглядные схемы, уборка веток | `blast-radius`, `pr-review`, `repo-tidy`, `review`, пробую с 2026-12-11, копии в `vendor/`; `grilling`, `spec-review` и `show-me` переделаны в `agent-kit` |
-| [lucasmeijer/lucas-skills](https://github.com/lucasmeijer/lucas-skills) | GitHub | `lplan`: согласовать план до кода — нумерованные предложения с альтернативами, ответ одним словом вроде `3b` | `lplan`, пробую с 2026-12-14; у автора нет лицензии, поэтому копия в `vendor/` только локальная, в git её нет |
+| [lucasmeijer/lucas-skills](https://github.com/lucasmeijer/lucas-skills) | GitHub | `lplan`: согласовать план до кода — нумерованные предложения с альтернативами, ответ одним словом вроде `3b` | `lplan`, пробую с 2026-12-14, перенесён в `agent-kit`; у автора нет лицензии |
 | мои | `agent-kit/` | цепочка задача → план → тикеты → ревью → pull request | все, ссылками |
 
 ### Дизайн

@@ -20,7 +20,6 @@
 | `pr-review` | Lancetnik/skills | `skills/engineering/pr-review` | `e7c6c14d` (2026-12-10) |
 | `review` | Lancetnik/skills | `skills/engineering/review` | `e7c6c14d` (2026-12-10) |
 | `repo-tidy` | Lancetnik/skills | `skills/productivity/repo-tidy` | `e7c6c14d` (2026-12-10) |
-| `lplan` | [lucasmeijer/lucas-skills](https://github.com/lucasmeijer/lucas-skills) | `skills/lplan` | `fef030e7` (2026-11-18), копия только локальная: у автора нет лицензии |
 
 Коммит — тот, с которым копия совпадает байт в байт.
 
