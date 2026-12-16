@@ -81,7 +81,7 @@
 
 | Источник | Где | Что там | Подключено |
 |---|---|---|---|
-| mattpocock/skills | GitHub | проектирование модулей, отладка, предметная область, прототипы, допрос плана, передача сессии | `writing-for-agents`, копия в `vendor/`; `handoff`, пробую с 2026-12-11 |
+| mattpocock/skills | GitHub | проектирование модулей, отладка, предметная область, прототипы, допрос плана, передача сессии | `writing-for-agents`, копия в `vendor/`; `handoff`, пробую с 2026-12-11, перенесён в `agent-kit`: передаёт состояние, а не пересказ |
 | obra/superpowers | `references/superpowers/` | целый порядок разработки от идеи до pull request, с TDD и планами | — |
 | EpicenterHQ/epicenter | GitHub | `abstraction`: свернуть сложную работу в минимум, нужный для решения | `abstraction`, пробую с 2026-11-16, копия в `vendor/` |
 | MrZoyo/deslop-GPT | GitHub | `deslop`: убрать лишние тесты, проверки и запасные ветки, которые накопил агент | `deslop`, копия в `vendor/` |
