@@ -100,7 +100,7 @@
 | Источник | Где | Что там | Подключено |
 |---|---|---|---|
 | N1arko/redaktura-skills | GitHub | редактура русских текстов по методу Сарычевой | `redaktura`, копия в `vendor/` |
-| coji/natural-japanese | GitHub | `natural-japanese`: пишет и правит деловой японский текст, убирает обороты нейросети; рядом `critical-thinking` — проверка документа глазами того, кто его утверждает | `natural-japanese`, пробую с 2026-12-17, копия в `vendor/` |
+| coji/natural-japanese | GitHub | `natural-japanese`: пишет и правит деловой японский текст, убирает обороты нейросети; `critical-thinking`: проверяет деловой документ глазами того, кто его утверждает | `natural-japanese` и `critical-thinking`, пробую с 2026-12-17, копии в `vendor/` |
 | blader/humanizer | GitHub | убирает из английского текста обороты, по которым видно нейросеть | — |
 | anthropics/skills | GitHub | `doc-coauthoring`: пошаговая совместная работа над документом | `doc-coauthoring`, пробую с 2026-11-16 |
 | EpicenterHQ/epicenter | GitHub | `google-devdocs-style`: английская документация по стилю Google | `google-devdocs-style`, пробую с 2026-11-16, копия в `vendor/` |
