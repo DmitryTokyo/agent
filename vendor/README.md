@@ -19,6 +19,7 @@
 | `pr-review` | Lancetnik/skills | `skills/engineering/pr-review` | `e7c6c14d` (2026-12-10) |
 | `review` | Lancetnik/skills | `skills/engineering/review` | `e7c6c14d` (2026-12-10) |
 | `repo-tidy` | Lancetnik/skills | `skills/productivity/repo-tidy` | `e7c6c14d` (2026-12-10) |
+| `natural-japanese` | coji/natural-japanese | `skills/natural-japanese` | `e303305` (2026-11-04) |
 
 Коммит — тот, с которым копия совпадает байт в байт.
 
