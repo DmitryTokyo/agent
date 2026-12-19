@@ -75,9 +75,14 @@ This repository is in the workspace `@WS@`. The workspace has these folders:
 - `secrets/.env`: secrets. `.envrc` loads them. Do not commit secrets.
 - `.venv/`: the Python environment of the repository and all worktrees. uv manages it.
 - `.ai/`: local agent files outside git.
-  - `.ai/tasks/`: folders of active tasks.
-  - `.ai/done/`: folders of finished tasks.
-  - `.ai/.tmp/`: temporary files of agents.
+
+## Agent files
+
+Keep all agent files in `@WS@/.ai/`. Do not put them in the repository.
+
+- Put temporary files in `.ai/.tmp/`.
+- Keep the files of a task in `.ai/tasks/<task>/` while you work on it.
+- Move the task folder to `.ai/done/` when the task is finished.
 
 When a skill or a rule names `.ai/`, use `@WS@/.ai/`.
 
