@@ -7,6 +7,7 @@
 #     assets/      large files outside git
 #     secrets/     .env with secrets, loaded by .envrc
 #     .venv/       Python environment, shared by <repo> and all worktrees
+#     .ai/         local agent files: tasks/, done/, .tmp/
 #
 # Usage: new-project <name> <repo> [--python]
 # Set PROJECTS_DIR to use a different parent folder.
@@ -25,7 +26,8 @@ projects="${PROJECTS_DIR:-$HOME/dev/projects}"
 ws="$projects/$name-workspace"
 [[ -e "$ws" ]] && { echo "Already exists: $ws" >&2; exit 1; }
 
-mkdir -p "$ws/$repo" "$ws/worktrees" "$ws/assets" "$ws/secrets"
+mkdir -p "$ws/$repo" "$ws/worktrees" "$ws/assets" "$ws/secrets" \
+  "$ws/.ai/tasks" "$ws/.ai/done" "$ws/.ai/.tmp"
 chmod 700 "$ws/secrets"
 cd "$ws/$repo"
 git init --quiet -b main
@@ -38,6 +40,7 @@ EOF
 
 cat > .gitignore <<'EOF'
 .env
+.ai/
 .venv/
 __pycache__/
 *.py[oc]
@@ -57,6 +60,35 @@ PATH_add "$VIRTUAL_ENV/bin"
 EOF
   UV_PROJECT_ENVIRONMENT="$ws/.venv" uv sync --quiet
 fi
+
+cat > AGENTS.md <<'EOF'
+# @REPO@
+
+TODO: describe the project in one sentence.
+
+## Workspace
+
+This repository is in the workspace `@WS@`. The workspace has these folders:
+
+- `worktrees/`: git worktrees of this repository. Create each new worktree here.
+- `assets/`: large files outside git.
+- `secrets/.env`: secrets. `.envrc` loads them. Do not commit secrets.
+- `.venv/`: the Python environment of the repository and all worktrees. uv manages it.
+- `.ai/`: local agent files outside git.
+  - `.ai/tasks/`: folders of active tasks.
+  - `.ai/done/`: folders of finished tasks.
+  - `.ai/.tmp/`: temporary files of agents.
+
+When a skill or a rule names `.ai/`, use `@WS@/.ai/`.
+
+## Rules
+
+The shared rules are in `~/dev/agent/workflow/README.md`.
+The rules of this repository win over the shared rules.
+EOF
+sed -i '' -e "s|@REPO@|$repo|g" -e "s|@WS@|$ws|g" AGENTS.md
+$python || sed -i '' '/^- `.venv\/`/d' AGENTS.md
+echo '@AGENTS.md' > CLAUDE.md
 
 direnv allow .
 echo "Created $ws"
