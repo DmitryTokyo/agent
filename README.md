@@ -11,6 +11,7 @@
   agent-kit/     мои скиллы (git: DmitryTokyo/agent-kit), оглавление в INDEX.md
   vendor/        копии чужих скиллов, которые подключены; как обновлять — в vendor/README.md
   references/    чужие наборы, только для чтения; отсюда ничего не подключено
+  bin/           скрипты; new-project создаёт workspace нового проекта
   README.md      этот файл
 ```
 

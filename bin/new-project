@@ -1,0 +1,62 @@
+#!/usr/bin/env bash
+# Create a project workspace in ~/dev/projects:
+#
+#   <name>-workspace/
+#     <repo>/      git repository with a committed .envrc
+#     worktrees/   git worktrees of <repo>
+#     assets/      large files outside git
+#     secrets/     .env with secrets, loaded by .envrc
+#     .venv/       Python environment, shared by <repo> and all worktrees
+#
+# Usage: new-project <name> <repo> [--python]
+# Set PROJECTS_DIR to use a different parent folder.
+set -euo pipefail
+
+usage() { echo "Usage: new-project <name> <repo> [--python]" >&2; exit 2; }
+
+[[ $# -ge 2 ]] || usage
+name="${1%-workspace}"
+repo="$2"
+python=false
+[[ "${3:-}" == "--python" ]] && python=true
+[[ $# -le 3 ]] || usage
+
+projects="${PROJECTS_DIR:-$HOME/dev/projects}"
+ws="$projects/$name-workspace"
+[[ -e "$ws" ]] && { echo "Already exists: $ws" >&2; exit 1; }
+
+mkdir -p "$ws/$repo" "$ws/worktrees" "$ws/assets" "$ws/secrets"
+chmod 700 "$ws/secrets"
+cd "$ws/$repo"
+git init --quiet -b main
+
+cat > .envrc <<'EOF'
+# The workspace is the parent folder of the main repository, also from a worktree.
+workspace="$(dirname "$(dirname "$(git rev-parse --path-format=absolute --git-common-dir)")")"
+dotenv_if_exists "$workspace/secrets/.env"
+EOF
+
+cat > .gitignore <<'EOF'
+.env
+.venv/
+__pycache__/
+*.py[oc]
+.DS_Store
+EOF
+
+if $python; then
+  version="$(python3 -c 'import sys; print("%d.%d" % sys.version_info[:2])')"
+  uv init --quiet --vcs none --name "$repo" --python "$version" .
+  cat >> .envrc <<'EOF'
+
+# Python environment, managed by uv, shared by the repository and its worktrees.
+export UV_PROJECT_ENVIRONMENT="$workspace/.venv"
+[[ -x "$UV_PROJECT_ENVIRONMENT/bin/python" ]] || uv sync --quiet
+export VIRTUAL_ENV="$UV_PROJECT_ENVIRONMENT"
+PATH_add "$VIRTUAL_ENV/bin"
+EOF
+  UV_PROJECT_ENVIRONMENT="$ws/.venv" uv sync --quiet
+fi
+
+direnv allow .
+echo "Created $ws"
